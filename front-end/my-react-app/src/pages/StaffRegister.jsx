@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import logo from '../assets/green_logo.png';
+import logo from '../assets/logo.png';
 
 function StaffRegister() {
   const navigate = useNavigate();

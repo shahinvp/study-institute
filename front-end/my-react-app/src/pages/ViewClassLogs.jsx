@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
-import logo from '../assets/white.png';
+import logo from '../assets/logo.png';
 import '../App.css';
 
 function ViewClassLogs() {

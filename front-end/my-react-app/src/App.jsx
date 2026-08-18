@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Routes, Route, NavLink, Navigate, useNavigate, useLocation } from 'react-router-dom';
-import SplashScreen from './pages/SplashScreen';
+
 import AssessmentForm from './pages/assessment_form';
 import ViewStudents from './pages/ViewStudents';
 import ClassLogForm from './pages/ClassLogForm';
@@ -13,13 +13,11 @@ import StaffLogin from './pages/StaffLogin';
 import StaffRegister from './pages/StaffRegister';
 import ManagerDashboard from './pages/ManagerDashboard';
 import StaffDetails from './pages/StaffDetails';
-import logo from './assets/green_logo.png';
+import logo from './assets/logo.png';
 import './App.css';
 
 function App() {
-  const [showSplash, setShowSplash] = useState(() => {
-    return !sessionStorage.getItem('splashShown');
-  });
+
 
   const [currentUser, setCurrentUser] = useState(() => {
     const saved = localStorage.getItem('currentUser');
@@ -51,11 +49,6 @@ function App() {
     }
   }, [currentUser]);
 
-  const handleSplashComplete = () => {
-    sessionStorage.setItem('splashShown', 'true');
-    setShowSplash(false);
-  };
-
   const handleLogout = () => {
     localStorage.removeItem('currentUser');
     localStorage.removeItem('access_token');
@@ -64,9 +57,7 @@ function App() {
     navigate('/staff-login');
   };
 
-  if (showSplash) {
-    return <SplashScreen onComplete={handleSplashComplete} />;
-  }
+
 
   // Public unauthenticated routes
   if (location.pathname === '/staff-login') {

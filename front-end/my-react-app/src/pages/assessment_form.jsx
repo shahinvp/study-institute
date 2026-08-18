@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
-import logo from '../assets/yellow.png';
+import logo from '../assets/logo.png';
 
 function AssessmentForm() {
   const currentUser = JSON.parse(localStorage.getItem('currentUser') || 'null');

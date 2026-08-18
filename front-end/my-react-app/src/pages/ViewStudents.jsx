@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import jsPDF from 'jspdf';
 import html2canvas from 'html2canvas';
 import '../App.css'; // Make sure styles are available
-import logo from '../assets/yellow.png'; // Use the logo for the PDF
+import logo from '../assets/logo.png'; // Use the logo for the PDF
 
 function ViewStudents() {
   const [students, setStudents] = useState([]);

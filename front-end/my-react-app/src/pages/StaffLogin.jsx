@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import logo from '../assets/green_logo.png';
+import logo from '../assets/logo.png';
 
 function StaffLogin({ onLoginSuccess }) {
   const navigate = useNavigate();
