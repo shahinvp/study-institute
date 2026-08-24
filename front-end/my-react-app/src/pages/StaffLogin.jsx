@@ -173,7 +173,17 @@ function StaffLogin({ onLoginSuccess }) {
         {!isForgotPasswordMode ? (
           <>
             <h1 style={{ margin: '0 0 6px 0', fontSize: '24px', color: '#0f172a', fontWeight: '800' }}>Staff Portal Login</h1>
-            <p style={{ margin: '0 0 30px 0', color: '#64748b', fontSize: '13px' }}>Welcome back! Sign in to access your dashboard.</p>
+            <p style={{ margin: '0 0 20px 0', color: '#64748b', fontSize: '13px' }}>Welcome back! Sign in to access your dashboard.</p>
+
+            <div style={{ marginBottom: '25px', padding: '12px', backgroundColor: '#fef3c7', border: '1px dashed #f59e0b', borderRadius: '8px', textAlign: 'left' }}>
+              <p style={{ margin: '0 0 8px 0', fontSize: '13px', fontWeight: '700', color: '#b45309' }}>🛠️ Test Credentials (Password: 123456)</p>
+              <ul style={{ margin: '0', paddingLeft: '20px', fontSize: '12px', color: '#92400e', lineHeight: '1.6' }}>
+                <li><strong>Director:</strong> username = director</li>
+                <li><strong>Manager:</strong> username = manager</li>
+                <li><strong>Assessor:</strong> username = assessor</li>
+                <li><strong>Mentor:</strong> username = mentor</li>
+              </ul>
+            </div>
 
             <form onSubmit={handleLoginSubmit} style={{ textAlign: 'left' }}>
               <div style={{ marginBottom: '20px' }}>
